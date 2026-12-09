@@ -1,0 +1,4 @@
+'use client';
+import { useState } from 'react';
+import { Menu, X, GraduationCap } from 'lucide-react';
+export default function Header(){const [open,setOpen]=useState(false);return <header className="header"><a className="brand" href="#home"><span className="brandmark"><GraduationCap size={23}/></span><span>MEDIA <b>KUPPIYA</b><small>LAHIRU K. MADHUSHAN</small></span></a><button className="mobile-toggle" onClick={()=>setOpen(!open)} aria-label="Toggle menu">{open?<X/>:<Menu/>}</button><nav className={open?'nav nav-open':'nav'}><a href="#home" onClick={()=>setOpen(false)}>Home</a><a href="#classes" onClick={()=>setOpen(false)}>Classes</a><a href="#about" onClick={()=>setOpen(false)}>About</a><a href="#notices" onClick={()=>setOpen(false)}>Notices</a><a href="#faq" onClick={()=>setOpen(false)}>FAQ</a><a className="nav-login" href="/login">Login</a><a className="btn btn-gold btn-small" href="/register">Register <span>↗</span></a></nav></header>}
